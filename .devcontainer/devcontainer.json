@@ -1,5 +1,5 @@
 {
-  "name": "convo-content-buddy-india84",
+  "name": "convo-content-buddy-india84-devcontainer",
   "image": "ghcr.io/intel-agency/convo-content-buddy-india84/devcontainer:main-latest",
   "containerEnv": {
     "DOTNET_ROOT": "/usr/share/dotnet"
